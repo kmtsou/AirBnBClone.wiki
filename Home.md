@@ -12,6 +12,7 @@ reviews
 bookings
 
 redux state pseudocode:
+```json
 store = {
     session: {},
     spots: {
@@ -34,3 +35,4 @@ store = {
         }
     }
 }
+```

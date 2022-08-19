@@ -1,0 +1,4 @@
+features:
+spots
+reviews
+bookings

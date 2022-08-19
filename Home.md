@@ -13,6 +13,7 @@ bookings
 
 redux state pseudocode:
 ```json
+{
 store = {
     session: {},
     spots: {
@@ -34,5 +35,6 @@ store = {
             spot: {spotData for the booking}
         }
     }
+}
 }
 ```

@@ -1,9 +1,11 @@
 ```
 store = {
-    session: { user: { ...userData},
+    session: { user: { ...userData}},
     spots: {
         ...spotId: { ...spotData}
+    },
     reviews: {
         ...reviewId: { ...reviewData}
+    },
 }
 ```

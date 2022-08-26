@@ -1,6 +1,6 @@
 Currently implemented features:
 
-#User Authentication
+## User Authentication
 
 * New users can create an account with a username, email and password. Upon submitting the signup form with invalid data , users will be informed about the validations they failed to pass.
 

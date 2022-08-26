@@ -8,13 +8,13 @@ Currently implemented features:
 * Only logged-in users can access certain features, such as creating spots and leaving reviews.
 * Users can log out anytime and redirect to the landing page.
 
-Spots CRUD:
+## Spots
 * Get all spots
 * Create a spot
 * Delete a spot
 * Update a spot
 
-Reviews CRUD:
+## Reviews
 * Get all reviews by a spot's Id
 * Create a review for a spot based on spot Id
 * Delete a review

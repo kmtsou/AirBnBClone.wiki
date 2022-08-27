@@ -9,12 +9,12 @@ Currently implemented features:
 * Users can log out anytime and redirect to the landing page.
 
 ## Spots
-* Get all spots
-* Create a spot
-* Delete a spot
-* Update a spot
+* The Clonebnb app is a platform for sharing and advertising short-term rental listings. The app will display all user created listing, including a spot details page.
+* A logged-in users can create a spot in order to advertise and give details to anyone who would want to rent that spot.
+* An owner of a spot can delete their listing of that spot.
+* An owner of a spot can update their spots details, such as price per night and description.
 
 ## Reviews
-* Get all reviews by a spot's Id
-* Create a review for a spot based on spot Id
-* Delete a review
+* A spot detail page will show all reviews left on that spot, including the name of the user whom left that review.
+* On a spot details page, logged-in users can leave a review if they haven't already.
+* A logged-in user can delete a review they created on a spot detail page.
